@@ -1,0 +1,22 @@
+SITIO WEB DE INVERSIONES SLOLA E.I.R.L.
+
+Archivos:
+- index.html
+- styles.css
+- assets/logo-inversiones-slola.png
+
+Para abrirlo:
+1. Descomprima el archivo ZIP.
+2. Haga doble clic en index.html.
+
+Para obtener una dirección pública:
+1. Suba toda la carpeta a un servicio de alojamiento de páginas estáticas.
+2. El servicio le entregará una URL pública.
+3. Coloque esa URL en el formulario de Motorola.
+
+Datos incluidos:
+- INVERSIONES SLOLA E.I.R.L.
+- RUC 20606738740
+- Teléfono +51 933 540 553
+- Correo slolacomunicaciones@gmail.com
+- Ayacucho, Perú
